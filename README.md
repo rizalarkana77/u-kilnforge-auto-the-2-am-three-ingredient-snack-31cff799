@@ -4,10 +4,12 @@
 [![rank](https://make.fun/badge/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799/rizalarkana77/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799)
 [![reward](https://make.fun/badge/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799/rizalarkana77/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799)
 
-Entry for the make.fun competition "The 2 AM Three-Ingredient Snack Recipe Contest".
+A make.fun midnight recipe with exactly three ingredients.
 
-Three fridge staples, one mug, 45 seconds: chips, salsa and cheese become midnight chilaquiles.
+Tortilla chips, salsa, and shredded cheese meet in a mug;
+45 microwave seconds later it eats like it was cooked.
 
-`main.py` is pure Python standard library. It validates the max-600-character gate and writes the text to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+Pure standard library. `main.py` taste-checks the
+600-character limit, then serves the recipe as `entry.txt`.
 
-Run: `python3 main.py`
+Try `python3 main.py`.
